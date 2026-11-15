@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "generated_at": 1798894159,
+ "services": {
+  "claude": {
+   "status": "stale",
+   "fetched_at": 1798678161,
+   "error": "auth",
+   "windows": [
+    {
+     "id": "5h",
+     "label": "5時間",
+     "used_pct": 0.0,
+     "resets_at": null
+    },
+    {
+     "id": "7d",
+     "label": "週",
+     "used_pct": 4.0,
+     "resets_at": 1798869600
+    }
+   ]
+  },
+  "codex": {
+   "status": "ok",
+   "fetched_at": 1798894159,
+   "windows": [
+    {
+     "id": "primary",
+     "label": "5時間",
+     "used_pct": 0.0,
+     "resets_at": 1798912164,
+     "window_sec": 18000
+    },
+    {
+     "id": "secondary",
+     "label": "週",
+     "used_pct": 8.0,
+     "resets_at": 1799391364,
+     "window_sec": 604800
+    }
+   ]
+  },
+  "muse": {
+   "status": "ok",
+   "fetched_at": 1798894159,
+   "windows": [
+    {
+     "id": "7d",
+     "label": "週",
+     "used_pct": 1.0,
+     "resets_at": 1799404440
+    }
+   ]
+  }
+ }
+}
